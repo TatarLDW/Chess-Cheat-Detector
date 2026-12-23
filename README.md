@@ -6,7 +6,7 @@
 
 > Detect engine assistance in chess games with Stockfish analysis and comprehensive visualizations
 
-# 👋 Hi, I'm TatarLDW
+# 👋 Hi, I'm Tatar
 
 ## 🔧 Chess Cheating Detection System Developer
 
