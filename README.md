@@ -39,7 +39,7 @@ python detailed_viz.py --player "Username"
 
 ### 📫 Contact Me
 - **Email**: tatarchess@gmail.com
-- **Discord**: tatarldw
+- **Discord**: tatarcm
 - **Instagram**: @tatarldw
 
 ### 💬 Need Help?
