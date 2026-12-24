@@ -6,5 +6,5 @@ Chess Cheating Detection System
 from cheat_detector import SimpleCheatDetector as BasicCheatDetector
 from cheat_detector_enhanced import EnhancedCheatDetector
 
-# You can also create aliases
+# Can also create aliases
 __all__ = ['BasicCheatDetector', 'EnhancedCheatDetector']
