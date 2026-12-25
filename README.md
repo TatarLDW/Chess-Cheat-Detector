@@ -15,10 +15,23 @@ I built a powerful chess cheating detection system that helps players identify e
 ## ✨ Features
 
 - 🔍 **Deep move analysis** - Accuracy, centipawn loss, engine correlation
+- ⏱️ **Time-usage analysis** - Detects unnatural think-time patterns (bullet/blitz/rapid aware)
 - 👤 **Player filtering** - Analyze specific players or sides
 - 📊 **Comprehensive metrics** - 9-in-1 visualizations, error classification
 - 📈 **Statistical analysis** - Pattern detection, trend analysis
 - 📄 **Multiple outputs** - Text reports, JSON, PNG, PDF
+
+## ⚙️ Configure Stockfish (required before running)
+
+This program relies on the **Stockfish** engine for analysis. Before running any Python command:
+
+1. **Download Stockfish** from [stockfishchess.org](https://stockfishchess.org/download/) for your OS.
+2. **Place the engine file** in the project, e.g.:
+```
+chess-cheating-detector/
+└── stockfish/
+    └── stockfish.exe
+```
 
 ## 🚀 Quick Start
 
