@@ -32,8 +32,20 @@ chess-cheating-detector/
 └── stockfish/
     └── stockfish.exe
 ```
+3. **Tell the program where it is** — two ways:
 
-## 🚀 Quick Start
+**Option 1: command line (recommended)**
+```bash
+python analyze_games_enhanced.py games.pgn --engine "C:\path\to\stockfish.exe"
+```
+
+**Option 2: edit config.py**
+```bash
+STOCKFISH_PATH = r"C:\path\to\stockfish.exe"
+```
+4. **Verify** — you should see ```Engine loaded successfully!```  when it works.
+
+### 🚀 Quick Start
 
 ```bash
 # Clone the repository
@@ -57,6 +69,6 @@ python detailed_viz.py --player "Username"
 
 ### 💬 Need Help?
 If you suspect cheating in your chess games and are inexperienced in python:
-1. Send me their Chess.com username
+1. Send me their Chess.com/Lichess username
 2. I'll run the analysis for you
 3. I'll send back a detailed report
